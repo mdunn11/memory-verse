@@ -4,6 +4,7 @@ const prompts = [
   "Recite the verse and its reference from memory. Then review the previous verse if you have one."
 ];
 
+const planSelect = document.querySelector("#plan");
 const dayLabel = document.querySelector("#day");
 const reference = document.querySelector("#reference");
 const verse = document.querySelector("#verse");
@@ -13,6 +14,19 @@ const next = document.querySelector("#next");
 
 let plan = plans[0];
 let day = 0;
+
+for (const item of plans) {
+  const option = document.createElement("option");
+  option.value = item.id;
+  option.textContent = item.name;
+  planSelect.append(option);
+}
+
+planSelect.addEventListener("change", () => {
+  plan = plans.find(item => item.id === planSelect.value);
+  day = 0;
+  render();
+});
 
 function render() {
   const totalDays = plan.verses.length * prompts.length;

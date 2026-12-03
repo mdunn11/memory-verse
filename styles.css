@@ -35,3 +35,14 @@ button { cursor: pointer; }
 button:hover:not(:disabled) { background: #dcebe5; }
 button:disabled { opacity: .5; cursor: default; }
 :focus-visible { outline: 3px solid #985419; outline-offset: 3px; }
+
+label { display: block; font-weight: 650; margin-bottom: .375rem; }
+select {
+  appearance: none;
+  background:
+    linear-gradient(45deg, transparent 50%, #31665b 50%) right 1.05rem center / .35rem .35rem no-repeat,
+    linear-gradient(135deg, #31665b 50%, transparent 50%) right .7rem center / .35rem .35rem no-repeat,
+    #fff;
+  padding-right: 2.25rem;
+  max-width: 100%;
+}

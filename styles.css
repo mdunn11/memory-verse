@@ -21,7 +21,7 @@ body { margin: 0; }
 .site-bar {
   max-width: 49rem;
   margin-inline: auto;
-  padding: 1.15rem 1rem;
+  padding: .35rem 1rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -29,12 +29,22 @@ body { margin: 0; }
   gap: .65rem 1.5rem;
 }
 .site-header a { color: var(--teal); }
-.brand { font-family: var(--headings); font-weight: 700; text-decoration: none; }
-.brand:hover { text-decoration: underline; }
+.brand { display: block; }
+.brand img { display: block; width: clamp(8rem, 35vw, 12rem); height: auto; }
 main { max-width: 49rem; margin-inline: auto; padding: clamp(2rem, 6vw, 4rem) 1rem; }
 h1, h2 { color: var(--teal); font-family: var(--headings); }
 h1 { margin: 0; font-size: clamp(1.9rem, 6vw, 3rem); line-height: 1.15; }
-.intro { margin: .85rem 0 1.75rem; line-height: 1.5; }
+.page-intro {
+  margin-bottom: 1.75rem;
+  padding: clamp(1.3rem, 5vw, 2.5rem);
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+  background:
+    linear-gradient(90deg, #fffafc 12%, rgba(255, 250, 252, .95) 52%, rgba(255, 250, 252, .7)),
+    url("./assets/cherry-blossoms.png") left 42% / cover no-repeat,
+    var(--card);
+}
+.intro { margin: .85rem 0 0; line-height: 1.5; }
 .card {
   background: var(--card);
   border: 1px solid var(--border);

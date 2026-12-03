@@ -8,6 +8,7 @@ const planSelect = document.querySelector("#plan");
 const dayLabel = document.querySelector("#day");
 const reference = document.querySelector("#reference");
 const verse = document.querySelector("#verse");
+const readInBible = document.querySelector("#read-in-bible");
 const prompt = document.querySelector("#prompt");
 const previous = document.querySelector("#previous");
 const next = document.querySelector("#next");
@@ -58,6 +59,8 @@ function render() {
   dayLabel.textContent = `Day ${day + 1} of ${totalDays}`;
   reference.textContent = verseReference;
   verse.textContent = verseText;
+  readInBible.href = "https://www.biblegateway.com/passage/?version=KJV&search=" +
+    encodeURIComponent(verseReference);
   prompt.textContent = prompts[day % prompts.length];
   previous.disabled = day === 0;
   next.disabled = day === totalDays - 1;

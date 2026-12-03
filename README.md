@@ -1,6 +1,6 @@
 # Memory Verse
 
-A browser app for memorizing Scripture. Choose **Faith & Trust** or **Prayer & Peace**. Each plan has 20 King James Version verse selections, with three days per verse to read, recall, and review. You can move through the days at your own pace.
+A browser app for memorizing Scripture. Choose from **Faith & Trust**, **Prayer & Peace**, **Love & Kindness**, **Hope & Courage**, and **Wisdom & Guidance**. Each plan has 20 King James Version verse selections, with three days per verse to read, recall, and review. You can move through the days at your own pace.
 
 ## Run locally
 

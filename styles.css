@@ -1,0 +1,37 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #172d29;
+  background: #edf4f1;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 44rem; margin: auto; padding: 3.5rem 1rem; }
+h1, h2, blockquote { font-family: Georgia, serif; }
+h1 { margin: 0; font-size: clamp(2.75rem, 9vw, 4.5rem); line-height: 1; }
+.intro { color: #3f5853; margin: .75rem 0 2rem; }
+.card {
+  background: #fff;
+  border: 1px solid #c9dad4;
+  border-radius: 1.25rem;
+  padding: clamp(1.25rem, 5vw, 2.5rem);
+  margin-block: 1rem;
+}
+#day { color: #3f5853; font-weight: 650; margin-top: 0; }
+h2 { font-size: 1.25rem; margin-bottom: .75rem; }
+blockquote { margin: 0; font-size: clamp(1.5rem, 5vw, 2.25rem); line-height: 1.35; }
+.translation { font-size: .875rem; color: #3f5853; }
+#prompt { border-top: 1px solid #c9dad4; padding-top: 1rem; margin-bottom: 0; }
+nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
+button, select {
+  font: inherit;
+  border: 1px solid #31665b;
+  border-radius: .5rem;
+  color: #172d29;
+  background: #fff;
+  padding: .65rem .875rem;
+}
+button { cursor: pointer; }
+button:hover:not(:disabled) { background: #dcebe5; }
+button:disabled { opacity: .5; cursor: default; }
+:focus-visible { outline: 3px solid #985419; outline-offset: 3px; }

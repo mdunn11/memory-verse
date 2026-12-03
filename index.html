@@ -15,11 +15,12 @@
     <label for="plan">Memory plan</label>
     <select id="plan"></select>
     <section class="card" aria-labelledby="reference">
-      <p id="day"></p>
+      <p id="day" aria-live="polite"></p>
       <h2 id="reference"></h2>
       <blockquote id="verse"></blockquote>
       <p class="translation">King James Version · excerpts</p>
       <p id="prompt"></p>
+      <button id="toggle-verse" type="button" aria-controls="verse" aria-expanded="true">Hide verse</button>
     </section>
     <nav aria-label="Plan days">
       <button id="previous" type="button">Previous day</button>

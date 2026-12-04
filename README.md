@@ -13,3 +13,9 @@ Commit these files at the root of a GitHub repository. In **Settings → Pages**
 ## Edit the plans
 
 The verse references and text are in `plans.js`. Keep 20 entries in each plan to preserve the 60-day schedule. Give each new plan a unique ID so its saved position stays separate.
+
+## Ministry design update
+
+The tool is presented as **Hide His Word in Your Heart**, with self-hosted Great Vibes, Montserrat and Lato fonts, a compact blush header, and a verse card coordinated with the ministry Resources page. Font licenses are in `assets/fonts/`.
+
+The five existing plans, KJV text, Bible Gateway links and `memory-verse-progress-v1` browser-storage key are retained. The day-position indicator shows where the visitor is in a plan; it does not certify memorization or completion. Three-day practice phases are labeled Read, Recall and Review.

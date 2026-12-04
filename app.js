@@ -64,6 +64,15 @@ function render() {
   prompt.textContent = prompts[day % prompts.length];
   previous.disabled = day === 0;
   next.disabled = day === totalDays - 1;
+  const meter = document.querySelector("#day-progress");
+  meter.max = totalDays;
+  meter.value = day + 1;
+  meter.textContent = dayLabel.textContent;
+  document.querySelector("#phase").textContent = ["Read & reflect", "Recall & practice", "Review & remember"][day % prompts.length];
+  document.querySelectorAll("[data-step]").forEach((step, index) => {
+    if (index === day % prompts.length) step.setAttribute("aria-current", "step");
+    else step.removeAttribute("aria-current");
+  });
   showVerse(true);
 }
 

@@ -3,43 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Scripture Memory Plans | I Am Free Indeed Ministries</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Montserrat:wght@600;700&amp;display=swap">
+  <title>Hide His Word in Your Heart | IAFIM</title>
+  <meta name="description" content="Commit Scripture to memory with five Bible memory plans. Read, recall, and reflect on God’s Word at your own pace.">
   <link rel="icon" type="image/png" href="./assets/iafim-icon.png">
   <link rel="stylesheet" href="./styles.css">
   <script defer src="./plans.js"></script>
   <script defer src="./app.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#practice">Skip to Scripture practice</a>
   <header class="site-header">
     <div class="site-bar">
-      <a class="brand" href="https://iafim.org/">
-        <img src="./assets/iafim-header-logo.png" alt="I Am Free Indeed Ministries home">
-      </a>
-      <a href="https://iafim.org/resources/">Back to Resources</a>
+      <a class="brand" href="https://iafim.org/"><img src="./assets/iafim-header-logo.png" alt="I Am Free Indeed Ministries home" width="336" height="222"></a>
+      <a class="back-link" href="https://iafim.org/resources/">Back to Resources</a>
     </div>
   </header>
-  <main>
-    <div class="page-intro">
-      <h1>Scripture Memory Plans</h1>
-      <p class="intro">Choose a 60-day plan and practice Scripture at your own pace.</p>
+  <section class="welcome" aria-labelledby="page-title">
+    <div class="welcome-inner">
+      <div class="welcome-copy">
+        <h1 id="page-title">Hide His Word in Your Heart</h1>
+        <p class="welcome-description">Commit Scripture to memory, reflect on His truth, and live it out each day.</p>
+        <p class="foundation-reference">Psalm 119:11 · KJV</p>
+      </div>
     </div>
-    <label for="plan">Memory plan</label>
-    <select id="plan"></select>
-    <section class="card" aria-labelledby="reference">
-      <p id="day" aria-live="polite"></p>
-      <h2 id="reference"></h2>
-      <blockquote id="verse"></blockquote>
-      <p class="translation">King James Version. Feel free to practice with the Bible translation you prefer. <a id="read-in-bible" target="_blank" rel="noopener noreferrer">Read in your Bible (opens in a new tab)</a>.</p>
-      <p id="prompt"></p>
-      <button id="toggle-verse" type="button" aria-controls="verse" aria-expanded="true">Hide verse</button>
+  </section>
+  <main id="practice" tabindex="-1">
+    <div class="plan-toolbar">
+      <div class="plan-choice"><label for="plan">Choose your plan</label><select id="plan"></select></div>
+      <p class="at-your-pace">A little time in the Word.<br><strong>A lasting place in your heart.</strong></p>
+    </div>
+    <section class="reading" aria-labelledby="reference">
+      <div class="reading-top"><p id="day" aria-live="polite"></p><p class="phase-label" id="phase">Read &amp; reflect</p></div>
+      <progress id="day-progress" value="1" max="60" aria-label="Current position in your memory plan">Day 1 of 60</progress>
+      <div class="verse-panel">
+        <h2 id="reference"></h2>
+        <blockquote id="verse"></blockquote>
+        <p class="translation">King James Version. Practice with your preferred translation if you wish.</p>
+        <a id="read-in-bible" target="_blank" rel="noopener noreferrer">Read in your Bible<span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+      <div class="practice-panel">
+        <ol class="practice-steps" aria-label="Three-day practice rhythm"><li data-step="0">Read</li><li data-step="1">Recall</li><li data-step="2">Review</li></ol>
+        <p id="prompt"></p>
+        <button id="toggle-verse" type="button" aria-controls="verse" aria-expanded="true">Hide verse</button>
+      </div>
     </section>
-    <nav aria-label="Plan days">
-      <button id="previous" type="button">Previous day</button>
-      <button id="next" type="button">Next day</button>
-    </nav>
+    <nav class="day-navigation" aria-label="Plan days"><button id="previous" type="button">Previous day</button><button id="next" type="button">Next day</button></nav>
+    <p class="progress-note">Take your time. Your place is saved in this browser when storage is available.</p>
   </main>
+  <footer class="site-footer"><p class="ministry-name">I Am Free Indeed Ministries</p><p class="footer-tagline">You Can Be Free Indeed.</p><a href="https://iafim.org/">IAFIM.org</a></footer>
 </body>
 </html>

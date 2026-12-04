@@ -22,3 +22,16 @@ main{max-width:890px;margin:auto;padding:32px 28px 38px;outline:none}.plan-toolb
 .practice-steps button{border:0;border-bottom:2px solid transparent;border-radius:0;padding:8px 2px;min-height:44px;background:transparent;color:#555;font:600 .875rem/1.6 Montserrat,Arial,sans-serif}
 .practice-steps button[aria-pressed="true"]{color:var(--pink-dark);border-bottom-color:var(--magenta)}
 .practice-steps button:hover:not(:disabled){color:var(--pink-dark);background:#f5e2eb}
+
+/* Visible guidance for first-time visitors; collapsible when familiar. */
+.how-to{margin:0 0 28px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(120deg,#fffafc,#f8e5ee);padding:20px 24px}
+.how-to summary{cursor:pointer;font:600 1.125rem/1.6 Montserrat,Arial,sans-serif;color:var(--teal);min-height:44px}
+.how-to summary:focus-visible{outline:3px solid var(--magenta);outline-offset:4px}
+.how-to-content{font-size:1rem;line-height:1.75}
+.how-to-content>p{margin:12px 0 16px}
+.how-to-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:0;margin:20px 0;gap:24px}
+.how-to-steps>li{border-left:2px solid var(--line);padding-left:15px}
+.how-to-steps strong{color:var(--pink-dark);font-family:Montserrat,Arial,sans-serif;font-size:1rem}
+.how-to-steps p{margin:7px 0 0}
+.how-to-content .how-to-note{font-size:.9375rem;margin-bottom:0}
+@media(max-width:650px){.how-to{padding:18px 20px}.how-to-steps{grid-template-columns:1fr;gap:18px}}

@@ -70,10 +70,9 @@ function render() {
   meter.textContent = dayLabel.textContent;
   document.querySelector("#phase").textContent = ["Read & reflect", "Recall & practice", "Review & remember"][day % prompts.length];
   document.querySelectorAll("[data-step]").forEach((step, index) => {
-    if (index === day % prompts.length) step.setAttribute("aria-current", "step");
-    else step.removeAttribute("aria-current");
+    step.setAttribute("aria-pressed", String(index === day % prompts.length));
   });
-  showVerse(true);
+  showVerse(day % prompts.length === 0);
 }
 
 for (const item of plans) {
@@ -100,6 +99,13 @@ next.addEventListener("click", () => {
   day += 1;
   saveProgress();
   render();
+});
+document.querySelectorAll("[data-step]").forEach((button, index) => {
+  button.addEventListener("click", () => {
+    day = Math.floor(day / prompts.length) * prompts.length + index;
+    saveProgress();
+    render();
+  });
 });
 toggleVerse.addEventListener("click", () => showVerse(verse.hidden));
 

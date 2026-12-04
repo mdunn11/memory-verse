@@ -42,8 +42,8 @@
         <a id="read-in-bible" target="_blank" rel="noopener noreferrer">Read in your Bible<span class="sr-only"> (opens in a new tab)</span></a>
       </div>
       <div class="practice-panel">
-        <ol class="practice-steps" aria-label="Three-day practice rhythm"><li data-step="0">Read</li><li data-step="1">Recall</li><li data-step="2">Review</li></ol>
-        <p id="prompt"></p>
+        <div class="practice-steps" role="group" aria-label="Choose a practice stage"><button type="button" data-step="0" aria-pressed="true" aria-controls="prompt verse">Read</button><button type="button" data-step="1" aria-pressed="false" aria-controls="prompt verse">Recall</button><button type="button" data-step="2" aria-pressed="false" aria-controls="prompt verse">Review</button></div>
+        <p id="prompt" aria-live="polite"></p>
         <button id="toggle-verse" type="button" aria-controls="verse" aria-expanded="true">Hide verse</button>
       </div>
     </section>
